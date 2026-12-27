@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Dandy's New Leaf World</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game" aria-label="Dandy's New Leaf World game"></canvas>
+
+  <div id="hud">
+    <div class="brand"><span class="flower">🌈</span><div><b>DANDY'S</b><small>NEW LEAF WORLD</small></div></div>
+    <div class="stats"><div>FLOOR <strong id="floor">1</strong></div><div>PROGRESS <strong id="progress">0%</strong></div><div>♥ <strong id="hearts">3</strong></div></div>
+  </div>
+
+  <div id="toast" role="status"></div>
+
+  <div id="start" class="overlay">
+    <div class="panel start-panel">
+      <div class="logo"><span>🌼</span><div><b>Dandy’s</b><em>NEW LEAF WORLD</em></div></div>
+      <p>Complete the machines. Keep out of reach of the Twisteds.</p>
+      <div class="toons">
+        <button class="toon selected" data-toon="Dandy" data-color="#f24e78"><i>🌼</i><b>Dandy</b><small>ALL-ROUND</small></button>
+        <button class="toon" data-toon="Vee" data-color="#84b544"><i>📺</i><b>Vee</b><small>EXTRACT</small></button>
+        <button class="toon" data-toon="Sprout" data-color="#d85a52"><i>🍓</i><b>Sprout</b><small>SUPPORT</small></button>
+      </div>
+      <button id="play" class="big">START RUN</button>
+      <div class="controls"><span>WASD / ARROWS</span><b>Move</b><span>SPACE</span><b>Interact</b><span>SHIFT</span><b>Run</b></div>
+    </div>
+  </div>
+
+  <div id="pause" class="overlay hidden">
+    <div class="panel"><h2>PAUSED</h2><button id="resume" class="big">RESUME</button><button id="restart" class="secondary">RESTART</button></div>
+  </div>
+
+  <div id="gameover" class="overlay hidden">
+    <div class="panel"><h2 id="endtitle">RUN OVER</h2><p id="endreason"></p><button id="again" class="big">PLAY AGAIN</button></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
